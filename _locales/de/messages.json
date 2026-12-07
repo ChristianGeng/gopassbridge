@@ -1,0 +1,187 @@
+{
+  "extensionDescription": {
+    "message": "Gopass Bridge ermöglicht das Durchsuchen und Einfügen von Anmeldedaten aus dem Gopass Passwort Manager.",
+    "description": "Description of the extension."
+  },
+  "browserActionTitle": {
+    "message": "Passwort aus Gopass einfügen",
+    "description": "Title of the popup menu."
+  },
+  "createNewEntryButtonText": {
+    "message": "neuen Eintrag erstellen",
+    "description": "Text of create new entry button"
+  },
+  "createAnotherEntryButtonText": {
+    "message": "einen weiteren Eintrag erstellen",
+    "description": "Text of create another entry button"
+  },
+  "copiedToClipboardMessage": {
+    "message": "kopiert in die Zwischenablage",
+    "description": "Text to display when an entry was copied to clipboard"
+  },
+  "couldNotDetermineUsernameMessage": {
+    "message": "Benutzername konnte nicht bestimmt werden",
+    "description": "shown when no username in response does not match current domain"
+  },
+  "authLoginDescription": {
+    "message": "Eintrag auswählen zur Authentifizierung mit",
+    "description": "description on basic auth login popup, url will be appended"
+  },
+  "authLoginOptionsInfo": {
+    "message": "(kann in den Einstellungen der Browser-Erweiterung deaktiviert werden)",
+    "description": "info that basic auth handling can be disabled in options"
+  },
+  "searchPlaceholder": {
+    "message": "tippen um zu suchen...",
+    "description": "placeholder in search field"
+  },
+  "searchButtonText": {
+    "message": "Suchen",
+    "description": "caption of search button"
+  },
+  "searchResultLoginTooltip": {
+    "message": "Anmelden",
+    "description": "tooltip for login button in search result"
+  },
+  "searchResultOpenTooltip": {
+    "message": "In neuem Tab öffnen",
+    "description": "tooltip for open button in search result"
+  },
+  "searchResultCopyTooltip": {
+    "message": "Kopieren",
+    "description": "tooltip for copy button in search result"
+  },
+  "searchResultDetailsTooltip": {
+    "message": "Details anzeigen",
+    "description": "tooltip for details button in search result"
+  },
+  "createNameLabel": {
+    "message": "Name",
+    "description": "label for name"
+  },
+  "createLoginLabel": {
+    "message": "Login / Benutzername",
+    "description": "label for login"
+  },
+  "createPasswordLabel": {
+    "message": "Passwort",
+    "description": "label for password"
+  },
+  "createGenerateLabel": {
+    "message": "Automatisch erzeugen",
+    "description": "label for generate checkbox"
+  },
+  "createGenerateLengthLabel": {
+    "message": "Passwortlänge",
+    "description": "label for length input"
+  },
+  "createUseSymbolsLabel": {
+    "message": "Symbole verwenden",
+    "description": "label for use symbols checkbox"
+  },
+  "createDoCreateButton": {
+    "message": "Erzeugen",
+    "description": "caption for create button"
+  },
+  "createDoAbortButton": {
+    "message": "Abbrechen",
+    "description": "caption for abort button"
+  },
+  "createPasswordAutogeneratePlaceholder": {
+    "message": "wird automatisch erzeugt",
+    "description": "password placeholder when autogeneration is used"
+  },
+  "createPasswordPlaceholder": {
+    "message": "Passwort hier eingeben",
+    "description": "password placeholder when input is used"
+  },
+  "optionsChangelogTitle": {
+    "message": "Änderungshistorie",
+    "description": "Title of changelog"
+  },
+  "optionsChangelogText": {
+    "message": "Änderungen können in der <a href=\"$URL$\" target=\"_blank\"/>Github Änderungshistorie</a> verfolgt werden.",
+    "description": "Text of changelog",
+    "placeholders": {
+      "url": {
+        "content": "https://github.com/gopasspw/gopassbridge/blob/master/CHANGELOG.md"
+      }
+    }
+  },
+  "optionsUsageHintsTitle": {
+    "message": "Tipps und Tricks",
+    "description": "Title of UsageHints"
+  },
+  "optionsUsageHintsClipboardText": {
+    "message": "Um ein Passwort in die Zwischenablage zu kopieren, Großstelltaste halten während man auf den Eintrag klickt",
+    "description": "Clipboard hint text"
+  },
+  "optionsUsageHintsDetailsText": {
+    "message": "Um den vollen Eintrag anzuzeigen, Alt Taste halten während man auf den Eintrag klickt",
+    "description": "Details hint text"
+  },
+  "optionsUsageHintsKeyboardShortcutText": {
+    "message": "Strg+Großstelltaste+U oder Cmd+Großstelltaste+U kann als Tastenkombination benutzt werden",
+    "description": "Keyboard shortcut to trigger popup"
+  },
+  "optionsSettingsTitle": {
+    "message": "Einstellungen",
+    "description": "Title of Settings"
+  },
+  "optionsMarkFieldsLabel": {
+    "message": "Felder blau markieren wenn als Login oder Passwort Feld erkannt",
+    "description": "label of mark fields checkbox"
+  },
+  "optionsSendNotificationsLabel": {
+    "message": "Erlaube Benachrichtigungen anzuzeigen falls nötig",
+    "description": "label of send notifications checkbox"
+  },
+  "optionsAppendToLoginName": {
+    "message": "Hänge Login/Benutzername an den Passwortpfad beim Erzeugen an",
+    "description": "label of append login to password path checkbox"
+  },
+  "optionsLoginAfterFillLabel": {
+    "message": "Einloggen wenn Logindaten ausgefüllt wurden",
+    "description": "label of login after fill checkbox"
+  },
+  "optionsHandleAuthRequestsLabel": {
+    "message": "Logindaten für HTTP-Basic-Authentifizierung zur Verfügung stellen",
+    "description": "label of handle auth requests checkbox"
+  },
+  "optionsDefaultFolderLabel": {
+    "message": "Standardordner für neue Logins",
+    "description": "label of default folder"
+  },
+  "optionsOmitKeysLabel": {
+    "message": "Schlüssel die in der Detailansicht nicht angezeigt werden sollen (durch Komma getrennt)",
+    "description": "keys to omit in detail view"
+  },
+  "optionsDefaultPasswordLengthLabel": {
+    "message": "Standardlänge für neue Passwörter",
+    "description": "default length of new passwords"
+  },
+  "optionsResetButtonText": {
+    "message": "Alle Einstellungen auf den Standard zurücksetzen",
+    "description": "text of reset button"
+  },
+  "noResultsForMessage": {
+    "message": "keine Suchergebnisse für",
+    "description": "Message shown if no results are found"
+  },
+  "noURLInEntry": {
+    "message": "Eintrag hat kein URL Attribut",
+    "description": "Shown when no url attribute in entry and page is loaded"
+  },
+  "cannotHandleMultipleAuthRequests": {
+    "message": "Vorherige Authentifizierung ist noch nicht abgeschlossen, bitte alle Popups schließen und erneut versuchen.",
+    "description": "Error when another basic authentication popup is already open"
+  },
+  "correctlySetup": {
+    "message": "Die Gopass Integration für diesen Browser ist wahrscheinlich nicht installiert. Bitte `gopass-jsonapi configure` ausführen.",
+    "description": "Error when gopassbridge is not correctly setup"
+  },
+  "extensionLocale": {
+    "message": "de",
+    "description": "The language code of this locale file"
+  }
+}
